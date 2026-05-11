@@ -1,0 +1,138 @@
+.testimonials {
+  background: var(--bg-2);
+  position: relative;
+  overflow: hidden;
+}
+
+.testimonials::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(59, 130, 246, 0.5), transparent);
+}
+
+.sliderWrap {
+  max-width: 780px;
+  margin: 0 auto;
+  background: var(--glass);
+  border: 1px solid var(--glass-border);
+  border-radius: 28px;
+  padding: 3.5rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.sliderWrap::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at top left, rgba(59,130,246,0.05), transparent 60%);
+  pointer-events: none;
+}
+
+.quoteGlyph {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 8rem;
+  font-weight: 900;
+  color: rgba(59, 130, 246, 0.1);
+  position: absolute;
+  top: -1rem;
+  left: 2rem;
+  line-height: 1;
+  pointer-events: none;
+}
+
+.slide {
+  min-height: 180px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 2rem;
+}
+
+.quote {
+  font-size: 1.1rem;
+  color: var(--text);
+  line-height: 1.85;
+  font-style: italic;
+  position: relative;
+  z-index: 1;
+}
+
+.author {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.avatar {
+  width: 54px;
+  height: 54px;
+  border-radius: 50%;
+  border: 2px solid var(--primary);
+  background: var(--bg-3);
+  object-fit: cover;
+}
+
+.name {
+  font-family: 'Space Grotesk', sans-serif;
+  font-weight: 700;
+  font-size: 1rem;
+  color: var(--text);
+}
+
+.role {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 2.5rem;
+}
+
+.btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1px solid var(--glass-border);
+  background: var(--glass);
+  color: var(--text-muted);
+  transition: all 0.25s;
+}
+
+.btn:hover {
+  border-color: var(--primary);
+  color: var(--primary-light);
+  background: rgba(59, 130, 246, 0.1);
+}
+
+.dots { display: flex; gap: 0.5rem; align-items: center; }
+
+.dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--text-dim);
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.dotActive {
+  width: 24px;
+  border-radius: 4px;
+  background: var(--primary);
+}
+
+@media (max-width: 600px) {
+  .sliderWrap { padding: 2rem; }
+  .quote { font-size: 0.95rem; }
+}
